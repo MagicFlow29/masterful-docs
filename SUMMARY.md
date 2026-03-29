@@ -13,3 +13,12 @@
 * [Documentation Infrastructure](technical/docs-infrastructure.md)
 * [Approval Workflow](technical/approval-workflow.md)
 * [Agent Instructions](technical/agent-instructions.md)
+
+## Marketing
+
+* [Brand Guidelines](marketing/brand-guidelines.md)
+* [Content Strategy](marketing/content/content-strategy.md)
+* [Documentation Structure](marketing/content/documentation-structure.md)
+* [Social Media Strategy](marketing/social/social-media-strategy.md)
+* [Content Calendar](marketing/social/content-calendar.md)
+* [Governance](marketing/operations/governance.md)
